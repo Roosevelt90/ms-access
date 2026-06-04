@@ -1,0 +1,13 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: access
+
+springdoc:
+  swagger-ui:
+    path: /swagger
+
+info:
+  title: API Biometría
+  version: 1.0.0
